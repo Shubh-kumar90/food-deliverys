@@ -53,5 +53,5 @@
 
 
 // Arrays
-let arr = [10, 30, 40, 50]; 
-console.log(arr);
+let arrs = [10, 30, 40, 50]; 
+console.log(arrs);
